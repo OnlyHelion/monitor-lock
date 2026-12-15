@@ -19,7 +19,7 @@ The first build in each one compiles the dependencies (a few minutes). Every bui
 The read tool refuses files over 20 KB.
 - Give each implementer its own ticket body plus a pointer to the spec issue. The spec (#8 was 13 KB) is reference, read on demand.
 - Exploration notes go in `_notes/<ticket>.md` at the repo root (root `_*` is gitignored; not `%TEMP%`, which gets cleared), one file per ticket, each under 15 KB.
-- Ledger entries: one line each, at most about 300 characters. Detail (TDD steps, test lists, deviations) goes in the archive file the entry points to.
+- Progress goes in the ticket as a comment, decisions in `docs/adr/`. No ledgers in this repo: it is public.
 
 ## Checks before merging a ticket back
 
